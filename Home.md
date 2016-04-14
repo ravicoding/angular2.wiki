@@ -1,2 +1,2 @@
-# Welcome to the simple project in angular2 wiki!
+# Welcome to the angular2!
 
